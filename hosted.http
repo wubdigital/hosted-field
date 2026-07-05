@@ -1,0 +1,7 @@
+POST https://api.tranzila.com/v1/auth/handshake
+Content-Type: application/json
+Authorization: Bearer YOUR_TEST_API_PASSWORD
+
+{
+    "terminal_name": "your_test_terminal_name"
+}
